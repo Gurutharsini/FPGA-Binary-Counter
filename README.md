@@ -51,7 +51,7 @@ The binary counter design was implemented and tested on the Digilent Basys 3 FPG
 
 ### FPGA Board Implementation
 
-![FPGA Board Implementation](YOUR_FIRST_IMAGE_FILENAME)
+![FPGA Board Implementation](WhatsApp Image 2026-12-17 at 8.47.04 PM.jpeg)
 
 ### LED Output
 
