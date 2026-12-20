@@ -59,8 +59,7 @@ The binary counter design was implemented and tested on the Digilent Basys 3 FPG
 ## 🎥 Project Demonstration
 
 The following video demonstrates the binary counter and LED blinking operation on the Basys 3 FPGA board.
-[▶ Watch Binary Counter Hardware Demonstration](WhatsApp%20Image%202026-12-17%20at%208.47.19%20PM.mp4)
-
+[▶ Watch Binary Counter Demonstration](WhatsApp%20Video%202026-12-17%20at%208.47.19%20PM.mp4)
 ## 🚀 How to Run the Project
 
 1. Open Xilinx Vivado Design Suite.
