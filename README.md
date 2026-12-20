@@ -55,13 +55,11 @@ The binary counter design was implemented and tested on the Digilent Basys 3 FPG
 
 ### LED Output
 
-![LED Output](YOUR_SECOND_IMAGE_FILENAME)
-
+![LED Output](WhatsApp%20Image%202026-12-17%20at%208.47.02%20PM.jpeg)
 ## 🎥 Project Demonstration
 
 The following video demonstrates the binary counter and LED blinking operation on the Basys 3 FPGA board.
-
-[▶ Watch Binary Counter Hardware Demonstration](YOUR_VIDEO_FILENAME)
+[▶ Watch Binary Counter Hardware Demonstration](WhatsApp%20Image%202026-12-17%20at%208.47.19%20PM.mp4)
 
 ## 🚀 How to Run the Project
 
